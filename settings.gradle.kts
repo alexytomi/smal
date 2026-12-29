@@ -1,4 +1,4 @@
-rootProject.name = "SimpleMinecraftAuthLibrary"
+rootProject.name = "smal"
 
 dependencyResolutionManagement {
     versionCatalogs {
